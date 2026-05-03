@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg1: #0d0d0f;
+  --bg2: #141416;
+  --bg3: #1a1a1e;
+  --bg4: #222228;
+  --border1: #2a2a32;
+  --border2: #383848;
+  --tx1: #e8e8f0;
+  --tx2: #9090a8;
+  --tx3: #5a5a70;
+  --purple: #7f77dd;
+  --purple-dim: #3c3489;
+  --purple-bg: #1a1830;
+  --teal: #1d9e75;
+  --teal-dim: #085041;
+  --teal-bg: #0a1f1a;
+  --amber: #ef9f27;
+  --amber-bg: #1e1608;
+  --red: #e24b4a;
+  --red-bg: #1f0d0d;
+  --green: #63cc44;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0; padding: 0;
+  background: var(--bg1);
+  color: var(--tx1);
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-size: 13px;
+  height: 100%;
+  overflow: hidden;
+}
+
+#__next, main { height: 100%; }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--bg1); }
+::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 3px; }
+
+/* Input reset */
+input, textarea, select {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  background: var(--bg3);
+  border: 1px solid var(--border1);
+  border-radius: 6px;
+  color: var(--tx1);
+  padding: 5px 8px;
+  outline: none;
+  transition: border-color 0.15s;
+}
+input:focus, textarea:focus, select:focus { border-color: var(--border2); }
+select { cursor: pointer; }
+textarea { resize: vertical; line-height: 1.5; }
+button { cursor: pointer; font-family: 'IBM Plex Sans', sans-serif; }
