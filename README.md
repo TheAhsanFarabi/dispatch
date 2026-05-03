@@ -169,57 +169,6 @@ $..name              → recursive descent
 
 ---
 
-## Deploy to Vercel
-
-### One-click deploy
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/YOUR_USERNAME/dispatch)
-
-### Manual deploy
-
-```bash
-# Install Vercel CLI
-npm i -g vercel
-
-# Deploy from project root
-vercel
-
-# Follow the prompts:
-# - Set up and deploy: Y
-# - Which scope: your account
-# - Link to existing project: N
-# - Project name: dispatch (or any name)
-# - Directory: ./  (current)
-# - Override settings: N
-```
-
-Vercel auto-detects Next.js. No environment variables are required — the app is fully self-contained with `localStorage` persistence.
-
-### Notes on Vercel deployment
-
-- The **proxy route** (`/api/proxy`) runs as a serverless function — it handles outbound HTTP requests server-side, bypassing CORS for any target API
-- **Persistence** is `localStorage`-based — scenarios and snapshots are stored in the browser. This means each user has their own isolated workspace. A future version can add Vercel KV or Neon Postgres for shared persistence
-- The `data/` directory (local disk persistence) is excluded from Git and not used on Vercel
-
-### Push to GitHub then deploy
-
-```bash
-# In your project directory
-git init
-git add .
-git commit -m "feat: initial Dispatch release"
-
-# Create repo on GitHub, then:
-git remote add origin https://github.com/YOUR_USERNAME/dispatch.git
-git branch -M main
-git push -u origin main
-
-# Then go to vercel.com → Add New Project → Import your repo
-# Vercel picks up the Next.js config automatically — hit Deploy
-```
-
----
-
 ## Usage guide
 
 ### Building a scenario
